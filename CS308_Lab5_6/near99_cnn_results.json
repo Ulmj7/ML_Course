@@ -1,0 +1,272 @@
+{
+  "parameter_limit_exclusive": 1650,
+  "seed": 996,
+  "epochs": 76,
+  "batch_size": 384,
+  "train_size": 55000,
+  "validation_size": 5000,
+  "test_size": 10000,
+  "validation_trials": [
+    {
+      "trial": 0,
+      "config": {
+        "channels": [
+          4,
+          6,
+          9
+        ],
+        "style": "dense",
+        "spatial": 2,
+        "head": "linear",
+        "deskew": false
+      },
+      "parameters": 1245,
+      "kd_weight": 0.45,
+      "validation_tta": 0.9842,
+      "validation_single": 0.9814,
+      "epoch": 76
+    },
+    {
+      "trial": 1,
+      "config": {
+        "channels": [
+          4,
+          6,
+          9
+        ],
+        "style": "dense",
+        "spatial": 2,
+        "head": "linear",
+        "deskew": true
+      },
+      "parameters": 1245,
+      "kd_weight": 0.45,
+      "validation_tta": 0.9902,
+      "validation_single": 0.9888,
+      "epoch": 68
+    },
+    {
+      "trial": 2,
+      "config": {
+        "channels": [
+          4,
+          6,
+          10
+        ],
+        "style": "dense",
+        "spatial": 2,
+        "head": "linear",
+        "deskew": true
+      },
+      "parameters": 1352,
+      "kd_weight": 0.35,
+      "validation_tta": 0.9886,
+      "validation_single": 0.983,
+      "epoch": 48
+    },
+    {
+      "trial": 3,
+      "config": {
+        "channels": [
+          6,
+          10,
+          16
+        ],
+        "style": "grouped",
+        "spatial": 3,
+        "head": "factorized",
+        "deskew": false
+      },
+      "parameters": 1544,
+      "kd_weight": 0.5,
+      "validation_tta": 0.9864,
+      "validation_single": 0.983,
+      "epoch": 56
+    },
+    {
+      "trial": 4,
+      "config": {
+        "channels": [
+          6,
+          10,
+          16
+        ],
+        "style": "grouped",
+        "spatial": 3,
+        "head": "factorized",
+        "deskew": true
+      },
+      "parameters": 1544,
+      "kd_weight": 0.4,
+      "validation_tta": 0.9878,
+      "validation_single": 0.9854,
+      "epoch": 40
+    },
+    {
+      "trial": 5,
+      "config": {
+        "channels": [
+          8,
+          12,
+          16
+        ],
+        "style": "separable",
+        "spatial": 2,
+        "head": "linear",
+        "deskew": false
+      },
+      "parameters": 1478,
+      "kd_weight": 0.5,
+      "validation_tta": 0.9872,
+      "validation_single": 0.9812,
+      "epoch": 72
+    },
+    {
+      "trial": 6,
+      "config": {
+        "channels": [
+          8,
+          12,
+          16
+        ],
+        "style": "separable",
+        "spatial": 2,
+        "head": "linear",
+        "deskew": true
+      },
+      "parameters": 1478,
+      "kd_weight": 0.35,
+      "validation_tta": 0.9906,
+      "validation_single": 0.9888,
+      "epoch": 60
+    },
+    {
+      "trial": 7,
+      "config": {
+        "channels": [
+          8,
+          12,
+          20
+        ],
+        "style": "separable",
+        "spatial": 3,
+        "head": "factorized",
+        "deskew": false
+      },
+      "parameters": 1228,
+      "kd_weight": 0.45,
+      "validation_tta": 0.9848,
+      "validation_single": 0.9798,
+      "epoch": 48
+    },
+    {
+      "trial": 8,
+      "config": {
+        "channels": [
+          8,
+          14,
+          24
+        ],
+        "style": "separable",
+        "spatial": 3,
+        "head": "factorized",
+        "deskew": false
+      },
+      "parameters": 1458,
+      "kd_weight": 0.45,
+      "validation_tta": 0.9866,
+      "validation_single": 0.983,
+      "epoch": 48
+    },
+    {
+      "trial": 9,
+      "config": {
+        "channels": [
+          8,
+          14,
+          24
+        ],
+        "style": "separable",
+        "spatial": 3,
+        "head": "factorized",
+        "deskew": true
+      },
+      "parameters": 1458,
+      "kd_weight": 0.45,
+      "validation_tta": 0.9882,
+      "validation_single": 0.9842,
+      "epoch": 52
+    },
+    {
+      "trial": 10,
+      "config": {
+        "channels": [
+          8,
+          14,
+          24
+        ],
+        "style": "separable",
+        "spatial": 3,
+        "head": "factorized",
+        "deskew": false
+      },
+      "parameters": 1458,
+      "kd_weight": 0.0,
+      "validation_tta": 0.9876,
+      "validation_single": 0.9824,
+      "epoch": 72
+    },
+    {
+      "trial": 11,
+      "config": {
+        "channels": [
+          10,
+          14,
+          24
+        ],
+        "style": "separable",
+        "spatial": 3,
+        "head": "factorized",
+        "deskew": false
+      },
+      "parameters": 1530,
+      "kd_weight": 0.35,
+      "validation_tta": 0.9876,
+      "validation_single": 0.9864,
+      "epoch": 60
+    }
+  ],
+  "selected": {
+    "trial": 6,
+    "config": {
+      "channels": [
+        8,
+        12,
+        16
+      ],
+      "style": "separable",
+      "spatial": 2,
+      "head": "linear",
+      "deskew": true
+    },
+    "parameters": 1478,
+    "kd_weight": 0.35,
+    "validation_tta": 0.9906,
+    "validation_single": 0.9888,
+    "epoch": 60
+  },
+  "test": {
+    "single": {
+      "accuracy": 0.9885,
+      "macro_f1": 0.9884172802206465,
+      "views": 1
+    },
+    "tta": {
+      "accuracy": 0.9919,
+      "macro_f1": 0.9918342962029817,
+      "views": 9
+    }
+  },
+  "checkpoint": "near99_cnn.pth",
+  "checkpoint_bytes": 17589
+}
