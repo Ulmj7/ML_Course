@@ -1,0 +1,220 @@
+{
+  "parameter_limit_exclusive": 1650,
+  "validation_target": 0.982,
+  "target_test_accuracy": 0.98,
+  "seed": 1650,
+  "epochs": 56,
+  "train_size": 55000,
+  "validation_size": 5000,
+  "test_size": 10000,
+  "validation_trials": [
+    {
+      "trial": 0,
+      "channels": [
+        2,
+        4,
+        6
+      ],
+      "spatial": 2,
+      "residual": true,
+      "distilled": true,
+      "parameters": 646,
+      "validation_accuracy": 0.9644,
+      "best_epoch": 36
+    },
+    {
+      "trial": 1,
+      "channels": [
+        3,
+        5,
+        8
+      ],
+      "spatial": 2,
+      "residual": false,
+      "distilled": true,
+      "parameters": 884,
+      "validation_accuracy": 0.9642,
+      "best_epoch": 40
+    },
+    {
+      "trial": 2,
+      "channels": [
+        3,
+        5,
+        8
+      ],
+      "spatial": 2,
+      "residual": true,
+      "distilled": true,
+      "parameters": 972,
+      "validation_accuracy": 0.9744,
+      "best_epoch": 30
+    },
+    {
+      "trial": 3,
+      "channels": [
+        3,
+        6,
+        9
+      ],
+      "spatial": 2,
+      "residual": false,
+      "distilled": true,
+      "parameters": 1081,
+      "validation_accuracy": 0.9764,
+      "best_epoch": 43
+    },
+    {
+      "trial": 4,
+      "channels": [
+        3,
+        6,
+        9
+      ],
+      "spatial": 2,
+      "residual": true,
+      "distilled": true,
+      "parameters": 1180,
+      "validation_accuracy": 0.9772,
+      "best_epoch": 40
+    },
+    {
+      "trial": 5,
+      "channels": [
+        4,
+        6,
+        9
+      ],
+      "spatial": 2,
+      "residual": true,
+      "distilled": true,
+      "parameters": 1245,
+      "validation_accuracy": 0.985,
+      "best_epoch": 49
+    },
+    {
+      "trial": 6,
+      "channels": [
+        4,
+        6,
+        10
+      ],
+      "spatial": 2,
+      "residual": false,
+      "distilled": false,
+      "parameters": 1242,
+      "validation_accuracy": 0.9774,
+      "best_epoch": 51
+    },
+    {
+      "trial": 7,
+      "channels": [
+        3,
+        5,
+        8
+      ],
+      "spatial": 3,
+      "residual": false,
+      "distilled": true,
+      "parameters": 1284,
+      "validation_accuracy": 0.9764,
+      "best_epoch": 21
+    },
+    {
+      "trial": 8,
+      "channels": [
+        4,
+        6,
+        10
+      ],
+      "spatial": 2,
+      "residual": true,
+      "distilled": true,
+      "parameters": 1352,
+      "validation_accuracy": 0.9824,
+      "best_epoch": 40
+    },
+    {
+      "trial": 9,
+      "channels": [
+        4,
+        7,
+        10
+      ],
+      "spatial": 2,
+      "residual": true,
+      "distilled": true,
+      "parameters": 1480,
+      "validation_accuracy": 0.9808,
+      "best_epoch": 56
+    },
+    {
+      "trial": 10,
+      "channels": [
+        4,
+        8,
+        11
+      ],
+      "spatial": 2,
+      "residual": false,
+      "distilled": true,
+      "parameters": 1612,
+      "validation_accuracy": 0.9808,
+      "best_epoch": 52
+    },
+    {
+      "trial": 11,
+      "channels": [
+        4,
+        8,
+        11
+      ],
+      "spatial": 2,
+      "residual": false,
+      "distilled": false,
+      "parameters": 1612,
+      "validation_accuracy": 0.9816,
+      "best_epoch": 41
+    }
+  ],
+  "selected": [
+    {
+      "role": "smallest",
+      "trial": 5,
+      "channels": [
+        4,
+        6,
+        9
+      ],
+      "spatial": 2,
+      "residual": true,
+      "distilled": true,
+      "parameters": 1245,
+      "validation_accuracy": 0.985,
+      "best_epoch": 49,
+      "checkpoint": "budget_cnn_smallest.pth",
+      "checkpoint_bytes": 13397,
+      "test_accuracy": 0.9832,
+      "macro_f1": 0.9831986167354284
+    },
+    {
+      "role": "highest_validation",
+      "trial": 5,
+      "channels": [
+        4,
+        6,
+        9
+      ],
+      "spatial": 2,
+      "residual": true,
+      "distilled": true,
+      "parameters": 1245,
+      "validation_accuracy": 0.985,
+      "best_epoch": 49,
+      "checkpoint": "budget_cnn_smallest.pth",
+      "checkpoint_bytes": 13397,
+      "test_accuracy": 0.9832,
+      "macro_f1": 0.9831986167354284
+    }
+  ]
+}
