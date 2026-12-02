@@ -1,0 +1,283 @@
+{
+  "seed": 308,
+  "epochs": 36,
+  "batch_size": 512,
+  "train_size": 55000,
+  "validation_size": 5000,
+  "test_size": 10000,
+  "device": "NVIDIA GeForce RTX 5070 Ti",
+  "reference": {
+    "parameters": 234570,
+    "validation_accuracy": 0.9724,
+    "test_accuracy": 0.977
+  },
+  "validation_trials": [
+    {
+      "trial": 0,
+      "channels": [
+        1,
+        2,
+        2
+      ],
+      "spatial": 2,
+      "parameters": 163,
+      "validation_accuracy": 0.8008,
+      "best_epoch": 12,
+      "seconds": 7.365079365001293
+    },
+    {
+      "trial": 1,
+      "channels": [
+        2,
+        2,
+        3
+      ],
+      "spatial": 2,
+      "parameters": 252,
+      "validation_accuracy": 0.8872,
+      "best_epoch": 31,
+      "seconds": 2.647847013999126
+    },
+    {
+      "trial": 2,
+      "channels": [
+        2,
+        3,
+        4
+      ],
+      "spatial": 2,
+      "parameters": 368,
+      "validation_accuracy": 0.9188,
+      "best_epoch": 25,
+      "seconds": 2.7658352600010403
+    },
+    {
+      "trial": 3,
+      "channels": [
+        2,
+        4,
+        6
+      ],
+      "spatial": 2,
+      "parameters": 580,
+      "validation_accuracy": 0.9588,
+      "best_epoch": 31,
+      "seconds": 2.688287280001532
+    },
+    {
+      "trial": 4,
+      "channels": [
+        3,
+        5,
+        8
+      ],
+      "spatial": 2,
+      "parameters": 884,
+      "validation_accuracy": 0.9658,
+      "best_epoch": 25,
+      "seconds": 2.7935632209992036
+    },
+    {
+      "trial": 5,
+      "channels": [
+        3,
+        5,
+        8
+      ],
+      "spatial": 3,
+      "parameters": 1284,
+      "validation_accuracy": 0.9788,
+      "best_epoch": 31,
+      "seconds": 2.756504920002044
+    },
+    {
+      "trial": 6,
+      "channels": [
+        3,
+        6,
+        9
+      ],
+      "spatial": 2,
+      "parameters": 1081,
+      "validation_accuracy": 0.9746,
+      "best_epoch": 36,
+      "seconds": 2.8256165879975015
+    },
+    {
+      "trial": 7,
+      "channels": [
+        4,
+        6,
+        9
+      ],
+      "spatial": 2,
+      "parameters": 1146,
+      "validation_accuracy": 0.9788,
+      "best_epoch": 36,
+      "seconds": 3.269637113000499
+    },
+    {
+      "trial": 8,
+      "channels": [
+        4,
+        6,
+        10
+      ],
+      "spatial": 2,
+      "parameters": 1242,
+      "validation_accuracy": 0.9806,
+      "best_epoch": 34,
+      "seconds": 3.2319354430001113
+    },
+    {
+      "trial": 9,
+      "channels": [
+        4,
+        6,
+        10
+      ],
+      "spatial": 3,
+      "parameters": 1742,
+      "validation_accuracy": 0.9832,
+      "best_epoch": 29,
+      "seconds": 3.2105374339989794
+    },
+    {
+      "trial": 10,
+      "channels": [
+        6,
+        10,
+        16
+      ],
+      "spatial": 3,
+      "parameters": 3548,
+      "validation_accuracy": 0.9882,
+      "best_epoch": 28,
+      "seconds": 3.7085359759985295
+    },
+    {
+      "trial": 11,
+      "channels": [
+        8,
+        14,
+        24
+      ],
+      "spatial": 3,
+      "parameters": 6366,
+      "validation_accuracy": 0.991,
+      "best_epoch": 28,
+      "seconds": 4.52102098099931
+    },
+    {
+      "trial": 12,
+      "channels": [
+        8,
+        16,
+        28
+      ],
+      "spatial": 3,
+      "parameters": 7890,
+      "validation_accuracy": 0.992,
+      "best_epoch": 33,
+      "seconds": 4.595580619003158
+    },
+    {
+      "trial": 13,
+      "channels": [
+        10,
+        18,
+        32
+      ],
+      "spatial": 3,
+      "parameters": 9904,
+      "validation_accuracy": 0.9932,
+      "best_epoch": 31,
+      "seconds": 5.452413966002496
+    },
+    {
+      "trial": 14,
+      "channels": [
+        12,
+        24,
+        40
+      ],
+      "spatial": 3,
+      "parameters": 15102,
+      "validation_accuracy": 0.9938,
+      "best_epoch": 32,
+      "seconds": 7.52605855100046
+    },
+    {
+      "trial": 15,
+      "channels": [
+        16,
+        32,
+        48
+      ],
+      "spatial": 3,
+      "parameters": 23098,
+      "validation_accuracy": 0.993,
+      "best_epoch": 36,
+      "seconds": 7.917925843998091
+    }
+  ],
+  "selected": [
+    {
+      "role": "smallest",
+      "trial": 6,
+      "channels": [
+        3,
+        6,
+        9
+      ],
+      "spatial": 2,
+      "parameters": 1081,
+      "validation_accuracy": 0.9746,
+      "best_epoch": 36,
+      "seconds": 2.8256165879975015,
+      "test_accuracy": 0.9759,
+      "macro_f1": 0.9757582460167029,
+      "checkpoint_bytes": 11025,
+      "checkpoint": "compact_smallest.pth",
+      "parameter_reduction": 216.9935245143386
+    },
+    {
+      "role": "validation_99",
+      "trial": 11,
+      "channels": [
+        8,
+        14,
+        24
+      ],
+      "spatial": 3,
+      "parameters": 6366,
+      "validation_accuracy": 0.991,
+      "best_epoch": 28,
+      "seconds": 4.52102098099931,
+      "test_accuracy": 0.9917,
+      "macro_f1": 0.9915749846654809,
+      "checkpoint_bytes": 32659,
+      "checkpoint": "compact_validation_99.pth",
+      "parameter_reduction": 36.84731385485391
+    },
+    {
+      "role": "highest_accuracy",
+      "trial": 14,
+      "channels": [
+        12,
+        24,
+        40
+      ],
+      "spatial": 3,
+      "parameters": 15102,
+      "validation_accuracy": 0.9938,
+      "best_epoch": 32,
+      "seconds": 7.52605855100046,
+      "test_accuracy": 0.994,
+      "macro_f1": 0.9939553553686016,
+      "checkpoint_bytes": 68065,
+      "checkpoint": "compact_highest_accuracy.pth",
+      "parameter_reduction": 15.532379817242749
+    }
+  ]
+}
